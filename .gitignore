@@ -1,0 +1,41 @@
+# IDE 和編輯器檔案
+.vscode/
+*.swp
+*.swo
+*~
+*.code-workspace
+
+# 系統檔案
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 編譯檔案
+*.exe
+*.obj
+*.o
+*.out
+*.dll
+*.so
+*.dylib
+
+# 暫存檔案
+*.tmp
+*.temp
+*.log
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 建置目錄
+build/
+dist/
+Debug/
+Release/
+
+# 其他
+*.bak
+*.backup

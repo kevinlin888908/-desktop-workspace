@@ -1,0 +1,26 @@
+{
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "build",
+            "command": "g++",
+            "args": [
+                "-o",
+                "${workspaceFolder}\\${input:executableName}.exe",
+                "*.cpp"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ],
+    "inputs": [
+        {
+            "id": "executableName",
+            "description": "Name of the executable file",
+            "default": "main",
+            "type": "promptString"
+        }
+    ]
+}

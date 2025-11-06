@@ -1,0 +1,10 @@
+{
+    "C_Cpp.errorSquiggles": "enabled", // 啟用錯誤波浪線
+    "files.associations": {
+        "ostream": "cpp",
+        // 在此處添加其他文件關聯
+    },
+    "editor.formatOnSave": true, // 自動格式化代碼
+    "editor.tabSize": 4, // 設置縮排為 4 個空格
+    "editor.detectIndentation": false // 禁用自動檢測縮排
+}

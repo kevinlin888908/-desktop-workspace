@@ -1,0 +1,19 @@
+練習visualcode/
+├── .gitignore                 ✅ Git 忽略檔案設定
+├── .vscode/                   📁 VS Code 設定資料夾
+│   ├── c_cpp_properties.json
+│   ├── herr.json
+│   ├── launch.json
+│   ├── settings.json
+│   └── tasks.json
+├── herofinishjsonphar.html    🌐 主要 HTML 檔案
+├── main.cpp                   💻 C++ 程式碼
+├── main.exe                   🔧 編譯後的執行檔
+├── myprogram.exe              🔧 另一個執行檔
+├── notjson.js                 📜 JavaScript 程式碼
+├── README.md                  📖 專案說明文件
+├── style.css                  🎨 CSS 樣式檔案
+├── 桌面.code-workspace        ⚙️ VS Code 工作區設定
+└── 請將此類專案送進github(google a)  📝 提醒檔案please send this project-like project into github(google a)
+please send this project-like project into github(google a)
+please send this project-like project into github(google a)
